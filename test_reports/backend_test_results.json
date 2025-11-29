@@ -1,0 +1,104 @@
+{
+  "timestamp": "2025-11-29T11:02:39.398670",
+  "total_tests": 16,
+  "passed_tests": 16,
+  "success_rate": 100.0,
+  "test_details": [
+    {
+      "test": "User Registration",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-11-29T11:02:34.044282"
+    },
+    {
+      "test": "User Registration for Login Test",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-11-29T11:02:34.305396"
+    },
+    {
+      "test": "User Login",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-11-29T11:02:34.564938"
+    },
+    {
+      "test": "Create Project",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-11-29T11:02:34.608261"
+    },
+    {
+      "test": "Get All Projects",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-11-29T11:02:34.644830"
+    },
+    {
+      "test": "Get Specific Project",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-11-29T11:02:34.687206"
+    },
+    {
+      "test": "Delete Project",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-11-29T11:02:34.728454"
+    },
+    {
+      "test": "Create Project for Document Test",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-11-29T11:02:34.765988"
+    },
+    {
+      "test": "Upload Document",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-11-29T11:02:34.809536"
+    },
+    {
+      "test": "Get Project Documents",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-11-29T11:02:34.848971"
+    },
+    {
+      "test": "Get Documents After Processing",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-11-29T11:02:36.882256"
+    },
+    {
+      "test": "Create Project for Chat Test",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-11-29T11:02:36.917975"
+    },
+    {
+      "test": "Send Chat Message (No Documents)",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-11-29T11:02:39.264847"
+    },
+    {
+      "test": "Get Chat History",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-11-29T11:02:39.321945"
+    },
+    {
+      "test": "Create Project for Analytics Test",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-11-29T11:02:39.361505"
+    },
+    {
+      "test": "Get Project Analytics",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-11-29T11:02:39.397946"
+    }
+  ]
+}
