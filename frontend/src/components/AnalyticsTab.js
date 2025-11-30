@@ -33,46 +33,55 @@ export const AnalyticsTab = ({ projectId }) => {
     return <p style={{ color: '#4B2E2F' }}>No analytics available</p>;
   }
 
+  // Get safe values with defaults
+  const total_documents = analytics.total_documents || 0;
+  const completed_documents = analytics.completed_documents || 0;
+  const processing_documents = analytics.processing_documents || 0;
+  const total_chunks = analytics.total_chunks || 0;
+  const total_chats = analytics.total_chats || 0;
+  const documents = analytics.documents || []; // This is the key fix
+
   const stats = [
     {
       title: 'Total Documents',
-      value: analytics.total_documents,
+      value: total_documents,
       icon: <FileText className="w-6 h-6" />,
       color: '#2C1A13'
     },
     {
       title: 'Completed',
-      value: analytics.completed_documents,
+      value: completed_documents,
       icon: <CheckCircle2 className="w-6 h-6" />,
       color: '#2C8B3E'
     },
     {
       title: 'Processing',
-      value: analytics.processing_documents,
+      value: processing_documents,
       icon: <Clock className="w-6 h-6" />,
       color: '#D97706'
     },
     {
       title: 'Text Chunks',
-      value: analytics.total_chunks,
+      value: total_chunks,
       icon: <Layers className="w-6 h-6" />,
       color: '#4B2E2F'
     },
     {
       title: 'Chat Queries',
-      value: analytics.total_chats,
+      value: total_chats,
       icon: <MessageSquare className="w-6 h-6" />,
       color: '#2C1A13'
     }
   ];
 
   const statusData = [
-    { name: 'Completed', value: analytics.completed_documents, color: '#2C8B3E' },
-    { name: 'Processing', value: analytics.processing_documents, color: '#D97706' }
+    { name: 'Completed', value: completed_documents, color: '#2C8B3E' },
+    { name: 'Processing', value: processing_documents, color: '#D97706' }
   ];
 
-  const documentsData = analytics.documents.slice(0, 10).map(doc => ({
-    name: doc.filename.substring(0, 20) + '...',
+  // FIXED: Now using the safe 'documents' variable that's guaranteed to be an array
+  const documentsData = documents.slice(0, 10).map(doc => ({
+    name: doc.filename?.substring(0, 20) + '...' || 'Unknown Document',
     chunks: doc.total_chunks || 0
   }));
 
